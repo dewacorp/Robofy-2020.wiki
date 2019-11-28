@@ -40,6 +40,8 @@ Changed the user_email and user_password accordingly.
   `]`
 `}`
 
+Click the folder with a plus icon and select Import JSON and point the file accordingly
+
 Close all Chrome browser.
 
 Play the macro
