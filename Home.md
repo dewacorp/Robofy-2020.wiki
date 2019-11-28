@@ -6,4 +6,5 @@
 
 To solve this, enable *Allow access to file URLs* in Chrome > Settings > Extensions > UI.Vision Kantu for Chrome > Details > Allow access to file URLs option
 
+## 
 
