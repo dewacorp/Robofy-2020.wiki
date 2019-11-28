@@ -4,6 +4,10 @@ Go to https://ui.vision/#get and select the UI.Vision RPA for Chrome and downloa
 
 Create a folder called C:\UIVIsion
 
+Copy the following code and named RunSpiceworksNetMon.json.
+
+Changed the user_email and user_password accordingly.
+
 `{`
   `"Name": "RunSpiceworksNetMon",`
   `"CreationDate": "2019-11-28",`
@@ -35,6 +39,14 @@ Create a folder called C:\UIVIsion
     `}`
   `]`
 `}`
+
+Close all Chrome browser.
+
+Play the macro
+
+Once worked OK, then right click on the macro and select **Export as HTML (plus autorun)** option
+
+To test this html just click the file and open using Chrome.
 
 
 
