@@ -58,6 +58,14 @@ To solve this, enable *Allow access to file URLs* in Chrome > Settings > Extensi
 
 ## Task Scheduler
 
+As after rebooting needs to login first, turn off asking the username and password in Windows Login.
+
+Run: netplwiz
+
+Select the account and uncheck the User must enter username and password to use this computer
+
+This will ask the username and password.
+
 Resources: 
 
 https://forum.ui.vision/t/run-a-macro-hourly/175/2
